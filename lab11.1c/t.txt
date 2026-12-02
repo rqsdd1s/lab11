@@ -1,0 +1,4 @@
+Hello. This is a test file.
+Second line, no dots here
+Third line... and more
+Last line. End.
